@@ -1,7 +1,7 @@
 <?php
 
-use Ernestdefoe\TopicMap\Api\Controller\RecordViewController;
-use Ernestdefoe\TopicMap\Api\Controller\ShowTopicMapController;
+use ErnestDefoe\TopicMap\Api\Controller\RecordViewController;
+use ErnestDefoe\TopicMap\Api\Controller\ShowTopicMapController;
 use Flarum\Extend;
 
 return [

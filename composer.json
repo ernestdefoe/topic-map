@@ -31,12 +31,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\TopicMap\\": "src/"
-        }
+            "ErnestDefoe\\TopicMap\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\TopicMap\\Tests\\": "tests/"
+            "ErnestDefoe\\TopicMap\\Tests\\": "tests/"
         }
     },
     "extra": {

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\TopicMap\Api\Controller;
+namespace ErnestDefoe\TopicMap\Api\Controller;
 
-use Ernestdefoe\TopicMap\TopicMap;
+use ErnestDefoe\TopicMap\TopicMap;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\RequestUtil;
 use Illuminate\Database\Eloquent\ModelNotFoundException;

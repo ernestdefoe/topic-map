@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\TopicMap;
+namespace ErnestDefoe\TopicMap;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Extension\ExtensionManager;
