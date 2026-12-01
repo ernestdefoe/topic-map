@@ -47,7 +47,11 @@
                 "name": "fas fa-map",
                 "backgroundColor": "#4f46e5",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/likes",
+                "fof/reactions"
+            ]
         }
     },
     "require-dev": {
