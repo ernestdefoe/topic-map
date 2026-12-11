@@ -27,13 +27,16 @@
     },
     "suggest": {
         "flarum/likes": "Enables the likes stat and the Top Replies panel (^2.0).",
-        "fof/reactions": "Alternative engagement source for the stat and Top Replies (^2.0)."
+        "fof/reactions": "Alternative engagement source for the stat and Top Replies (^2.0).",
+        "ernestdefoe/bespoke": "Topic Map reads Bespoke's view counts and leaves view tracking to it"
     },
     "autoload": {
         "psr-4": {
             "ErnestDefoe\\TopicMap\\": "src/"
         },
-        "files": ["compat.php"]
+        "files": [
+            "compat.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {
@@ -51,7 +54,8 @@
             },
             "optional-dependencies": [
                 "flarum/likes",
-                "fof/reactions"
+                "fof/reactions",
+                "ernestdefoe/bespoke"
             ]
         }
     },
