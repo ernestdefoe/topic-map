@@ -44,14 +44,14 @@
 }
 .TopicMap-avatars { display: flex; align-items: center; }
 .TopicMap-avatar {
-  width: 26px; height: 26px; margin-right: -8px; border-radius: 50%;
+  width: 26px; height: 26px; margin-inline-end: -8px; border-radius: 50%;
   border: 2px solid var(--body-bg); object-fit: cover;
   &--letter {
     display: grid; place-items: center; background: var(--control-bg);
     color: var(--text-color); font-size: 11px; font-weight: 700;
   }
 }
-.TopicMap-avatars .TopicMap-avatar:last-child { margin-right: 0; }
+.TopicMap-avatars .TopicMap-avatar:last-child { margin-inline-end: 0; }
 
 .TopicMap-topBtn {
   border-radius: 999px;
@@ -63,11 +63,11 @@
   position: relative; z-index: 2;
 }
 .TopicMap-reply {
-  display: flex; gap: 10px; align-items: flex-start; text-align: left;
+  display: flex; gap: 10px; align-items: flex-start; text-align: start;
   border: 1px solid var(--control-bg); background: var(--body-bg);
   border-radius: 10px; padding: 10px 12px; cursor: pointer;
   &:hover { background: var(--control-bg); }
-  .TopicMap-avatar { flex: none; margin-right: 0; }
+  .TopicMap-avatar { flex: none; margin-inline-end: 0; }
 }
 .TopicMap-replyBody { min-width: 0; }
 .TopicMap-replyMeta {
@@ -97,6 +97,6 @@
   .TopicMap-bar { flex-direction: column; align-items: stretch; gap: 12px; }
   .TopicMap-stats { flex-wrap: nowrap; justify-content: space-between; gap: 8px; }
   .TopicMap-avatars .TopicMap-avatar:nth-child(n+4) { display: none; }
-  .TopicMap-avatars .TopicMap-avatar:nth-child(3) { margin-right: 0; }
+  .TopicMap-avatars .TopicMap-avatar:nth-child(3) { margin-inline-end: 0; }
   .TopicMap-topBtn { justify-content: center; }
 }
